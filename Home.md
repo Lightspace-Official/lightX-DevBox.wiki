@@ -1,1 +1,1 @@
-Welcome to the lightX-DevBox wiki! Here you can learn how to code, install and distribute your own lightX code and packages!
+Welcome to the lightX-DevBox wiki - here you can learn how to code, install and distribute your own lightX code and packages! If you are a new user go to 'First Start Up & Intro' for useful info about how to start using lX.
