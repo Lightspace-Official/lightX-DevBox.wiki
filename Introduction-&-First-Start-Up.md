@@ -9,3 +9,6 @@ Launch lX from your Start Menu, and type in `mk program` to make a new code proj
 Well Done! You have created your first program, now let's test and run it! Open lightX again, open your program directory in file explorer and tap the text at the top and copy it. In lightX, type `cd` and right click to paste the directory. Press enter and after type `run program` and to run the program type `HelloWorld.lxp`. It should say 'Hello World!'. Congrats! You created your first program, and run it!
 
 ### Compile your program
+lX can build for Windows, but it is still in BETA, you can build by first opening lightX DB Terminal, then type 'install pkg' then 'compiler' and the wait for it to complete, then 'cd' then 'compiler' after 'run program' and then 'lx requirementsments.txt', this command will download and install all the pip packages you need for the compiler. After, 'run program', and lastly, type 'run.lxp'. This will open our GUI compiler, which you can use to compile .lxp programs.
+
+Well Done! You made your first program and compiled it into a Windows EXE!
