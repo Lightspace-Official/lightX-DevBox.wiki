@@ -1,5 +1,5 @@
 # Packages and modules in LightX
-Packages are very easy to install and use in lightX DB, they are installed if you want to use a addtional feature of lightX DB, such as compiling a lxp program.
+Packages are very easy to install and use in lightX DB, they are installed if you want to use a additional feature of lightX DB, such as compiling a lxp program.
 
 To install a package, use 'install pkg' to choose a package and use it, for our example, we are going to install a module called 'example', you can download it using the 'install pkg' command and then 'example' to download it, then use cd to mount the 'example' dir, and then use 'run program' and then 'example.lxp'. Well done, you have installed a external module & run it!
 
