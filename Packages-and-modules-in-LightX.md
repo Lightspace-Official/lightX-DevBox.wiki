@@ -10,8 +10,8 @@ You can download more lightX DB packages by looking and searching for what packa
 Our next upcoming packages are going to be:
 * **Lightfinder** <br>
     A external package of the official Lightfinder in lightX DB
-* **LightX OS Package** <br>
-A package to help you make your own apps or develop for the LightX OS System.
+* **LASM** <br>
+A package to help you make your own apps, develop for the LightX OS System or make your own. Currently in BETA.
 
 ## lightX DevBox Current Packages
 
