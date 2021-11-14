@@ -21,3 +21,6 @@ Usage: Run 'run.lxp' to compile your lxp programs. <br>
 * **Example Program** <br>
 Pkg name: `example`<br>
 Usage: Run 'run.lxp' to see a example text. <br>
+
+## Make your own external package
+To get started, think about what features you want your GLIP Pkg to have, or what other program you want to embed into lightX. When you are done, use Python, LXP or .exe compiled apps to make your program, you can also modify the main lightX to make your own command.  
