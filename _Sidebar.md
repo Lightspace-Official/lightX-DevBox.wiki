@@ -1,0 +1,1 @@
+You will find all the info you need about lightX DB, on this wiki.
